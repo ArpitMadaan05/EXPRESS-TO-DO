@@ -1,0 +1,16 @@
+{
+  "name": "express-todo",
+  "version": "1.0.0",
+  "description": "Simple TODO Application",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Arpit Madaan",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0"
+  }
+}
